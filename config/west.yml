@@ -17,5 +17,8 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: v0.3-branch
+    - name: zmk-pointing-acceleration
+      url: https://github.com/tkk00/zmk-pointing-acceleration
+      revision: d9e252ad6c372f9be7ec34057eb9e9921e986f6c
   self:
     path: config
